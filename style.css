@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: #f2f2f2;
+    font-family: 'Open-sans';
+}
+.header {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    border-bottom: 2px solid #ddd;
+
+}
+.cv-container {
+    max-width: 1400px;
+    width: 100%;
+    margin: 30px auto;
+    background-color: #ffff;
+    display: flex;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+.sidebar {
+    width: 35%;
+    background-color: #e9ecef;
+    padding: 20px;
+}
+.header .potoProfil {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-right: 20px;
+    margin-bottom: 0;
+}
+.box {
+    margin-bottom:  20px;
+}
+.box h4 {
+    border-bottom: 3px solid #666;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+.box ul {
+    padding-left: 18px;
+}
+.box p, .box li {
+    font-size: 13px;
+    line-height: 1.6;
+}
+.content {
+    width: 65%;
+    padding: 30px;
+}
+.content h1 {
+    font-size: 26px;
+}
+.content h3 {
+    color: gray;
+    margin-bottom: 20px;
+}
+.content section {
+    margin-bottom: 25px;
+}
+.content h2 {
+    font-size: 16px;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 10PX;
+}
+.content h4 {
+    margin-top: 10px;
+}
+.content p, .content li {
+    font-size: 14px;
+    line-height: 1.7;
+}
+.content ul {
+    padding-left: 20px;
+}
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        text-align: center;
+    }
+    .header .potoProfil {
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+    .cv-container{
+        flex-direction: column;
+    }
+    .sidebar, .content {
+        width: 100%;
+    }
+}
